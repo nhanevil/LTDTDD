@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">THIGIUAKY</string>
+    <string name="hint_name">Tên hàng</string>
+    <string name="hint_qty">Số lượng</string>
+    <string name="hint_price">Đơn giá</string>
+    <string name="btn_text">GUI SANG MAN 2</string>
+    <string name="result_placeholder">KET QUA HIEN THI O DAY</string>
+    <string name="detail_info">Thông tin nhận</string>
+
+</resources>
